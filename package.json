@@ -1,0 +1,8 @@
+{
+  "name": "wp-sms-gateway",
+  "version": "1.0.0",
+  "description": "Edge gateway proxy for the WP-SMS WordPress plugin — forwards outbound SMS API calls to your upstream provider",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "keywords": ["wordpress", "wp-sms", "sms", "sms-gateway", "twilio", "plivo", "kavenegar"]
+}
